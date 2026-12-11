@@ -82,37 +82,37 @@
 <tr>
     
 <td align="center">
-        <img src="https://camo.githubusercontent.com/afdf5a3b933086604f6acf89a8fa2a321aaa6d912919c573f87545587a59333f/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f72656163742d69636f6e2e737667" width="50"/> 
-<p>React</p>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="50"/> 
+        <p>React</p>
 </td>
 
 <td align="center">
-        <img src="https://camo.githubusercontent.com/b82ba4759c3c8d435b1b8f77eb7c8e22001d7e6a573500579e26da729eaa9443/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f7468756d622f392f39392f556e6f6666696369616c5f4a6176615363726970745f6c6f676f5f322e7376672f32353070782d556e6f6666696369616c5f4a6176615363726970745f6c6f676f5f322e7376672e706e67" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="50"/>
         <p>JavaScript</p>
 </td>
 
 <td align="center">
-        <img src="https://camo.githubusercontent.com/5c3873b6812ecfb1d2bc6ece8c2c548d53d151c2edbf6b0281207672ca3ab0a8/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f74732d69636f6e2e737667" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="50"/>
         <p>TypeScript</p>
 </td>
 
 <td align="center">
-        <img src="https://camo.githubusercontent.com/e33c2722bc49b4b7c2a45d5a09f8f04b1390dfed4e602559d459e1ac3978c22f/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d68746d6c" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="50"/>
         <p>HTML</p>
 </td>
 
 <td align="center">
-        <img src="https://camo.githubusercontent.com/172955bb3607509689ce7f348b40c8c7bbe6335b071db669635340784ce610ec/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d637373" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css/css-original.svg" width="50"/>
         <p>CSS</p>
 </td>
 
 <td align="center">
-        <img src="https://camo.githubusercontent.com/6acfbb2f1cad6ae639f9054c1087275eb74dfa65e9bae9ff419790bb56b3754b/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d626f6f747374726170" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" width="50"/>
         <p>Bootstrap</p>
 </td>
 
 <td align="center">
-        <img src="https://camo.githubusercontent.com/971dc0f889a81abf890b811ea97765459c01e50470aa92927fc63109867dc35e/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f7765627061636b2d69636f6e2e737667" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg" width="50"/>
         <p>Webpack</p>
 </td>
 
@@ -127,37 +127,37 @@
 <tr>
 
   <td align="center">
-          <img src="https://camo.githubusercontent.com/e8e3150052ccc7ce0fedf704278bbe1f136dc684c7d619b14d385b7d47b8c60c/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d6e6f64656a73" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="50"/>
           <p>Node.js</p>
   </td>
 
   <td align="center">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnDneBGnQL7E9hZDwztRO1GfQcCj1FqRrhBw&s" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" width="50"/>
           <p>Express.js</p>
   </td>
 
   <td align="center">
-          <img src="https://sequelize.org/img/logo.svg" alt="" style="width: 50px;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sequelize/sequelize-original.svg" alt="" width="50">
           <p>Sequelize ORM</p>
   </td>
 
   <td align="center">
-          <img src="https://ih1.redbubble.net/image.438912065.6243/raf,360x360,075,t,fafafa:ca443f4786.jpg" style="width: 50px;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongoose/mongoose-original.svg" width="50">
           <p>Mongoose ODM</p>
   </td>
 
   <td align="center">
-          <img src="https://camo.githubusercontent.com/5b4b25166b2912d10e129f1a02977921e256ae5bedefb91e9a12d025fd2b6b7b/68747470733a2f2f70726f66696c696e61746f722e7269736861762e6465762f736b696c6c732d6173736574732f6a6176612d6f726967696e616c2d776f72646d61726b2e737667" style="width: 50px;">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="50">
           <p>Java</p>
   </td>
 
   <td align="center">
-          <img src="https://camo.githubusercontent.com/d7f81f6d4cfa55056568314a53cac1cfd12f690bccf1e2c1d315ca6a17d39747/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f707974686f6e2d69636f6e2e737667" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50"/>
           <p>Python</p>
   </td>
 
   <td align="center">
-          <img src="https://www.jumpingrivers.com/blog/python-api-deployment-rstudio-flask/flask.png" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="50"/>
           <p>Flask</p>
   </td>
 
@@ -172,37 +172,37 @@
 <tr>
 
   <td align="center">
-          <img src="https://camo.githubusercontent.com/166d7510eddc438981693781e5252ddcf99f0445f80b91b7986f2f7f122f9892/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f6d7973716c2d69636f6e2e737667" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="50"/>
           <p>MySQL</p>
   </td>
 
   <td align="center">
-          <img src="https://img.icons8.com/color/1200/microsoft-sql-server.jpg" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="50"/>
           <p>SQL Server</p>
   </td>
 
   <td align="center">
-          <img src="https://camo.githubusercontent.com/3f64455ed2487f1300832f38d3de984a7260ba5c5887f4d9e4e9959e8911e64a/68747470733a2f2f736b696c6c69636f6e732e6465762f69636f6e733f693d6d6f6e676f6462" width="50"/>
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" width="50"/>
           <p>MongoDB</p>
   </td>
   
   <td align="center">
-        <img src="https://img.icons8.com/color/512/google-cloud.png" width="70"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="70"/>
         <p>GCP</p>
   </td>
   
   <td align="center">
-        <img src="https://user-images.githubusercontent.com/52828703/213916109-4c7913f6-8d9c-4086-95e0-190912e9301a.svg" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netlify/netlify-original.svg" width="50"/>
         <p>Netlify</p>
   </td>
 
   <td align="center">
-        <img src="https://user-images.githubusercontent.com/25181517/192108372-f71d70ac-7ae6-4c0d-8395-51d8870c2ef0.png" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="50"/>
         <p>Git</p>
   </td>
 
   <td align="center">
-        <img src="https://camo.githubusercontent.com/16b52621932a556fbac9ae4101250a283e6cddf0b2b7ed1a218a2d4d95cd356b/68747470733a2f2f74656368737461636b2d67656e657261746f722e76657263656c2e6170702f6769746875622d69636f6e2e737667" width="50"/>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="50"/>
         <p>GitHub</p>
   </td>
 
