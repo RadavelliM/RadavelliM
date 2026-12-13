@@ -66,7 +66,7 @@
 <br>
 <br>
 
-###
+####
 <div>
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Confira%20minha%20Stack:&fontSize=70&fontColor=00ffff&fontAlign=50&fontAlignY=60&stroke=-&animation=fadeIn&descSize=20&descAlign=50&descAlignY=50&textBg=false&color=gradient"  />
 </div>
@@ -232,6 +232,17 @@
   <br>
   <br>
 
+  <h1 align="center">💻 Aplicativo Desktop - Sorteio Dizimistas</h1>
+   Aplicativo Desktop construído com TypeScript, Electron, Node.js, EJS, CSS e testes em Jest. O aplicativo foi desenvolvido para ajudar uma comunidade religiosa a realizar sorteio de brindes para dizimistas da igreja, contando com cadastro completo de dizimistas, participantes mensais, roleta interativa para dizimistas, roleta para participantes gerais, além de histórico de dizimistas sorteados durante todo o período.
+
+  * Link do repositório: https://github.com/RadavelliM/sorteio-dizimistas
+  <br>
+
+  <br>
+  <img src="./line.gif" />
+  <br>
+  <br>
+
 <h1 align="center">⚛ Portfólio React</h1>
   Portfólio pessoal profissional desenvolvido com React + Vite. A aplicação usa tecnologias modernas como React Hooks, juntamente com React Router para tratamento de páginas inexistentes. O portfólio utiliza Styled-components + CSS modules para estilização e responsividade, além de animações e transições suaves com a biblioteca framer-motion. O projeto em React conta com a tecnologia WebGl, responsável por renderizar animações tridimensionais no navegador através da linguagem GLSL, escrita em C, sendo usada para criar uma Hero Section animada e interativa.
 
@@ -276,7 +287,7 @@
 
 
 
-###
+#####
 
 <br>
 <img src="./line.gif" />
@@ -287,7 +298,7 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Gradua%C3%A7%C3%A3o&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
 
-###
+#####
 
 <p align="left">
   🎓 Formação Acadêmica
@@ -297,7 +308,7 @@
   <br>
   📍 Univille
   <br>
-  📚 3° semestre
+  📚 5° semestre
   <br>
   📅 Início: 2025
   <br>
@@ -306,7 +317,7 @@
   🎯 Foco em arquitetura de software, estruturas de dados, banco de dados e desenvolvimento web.
 </p>
 
-###
+#####
 
 
 
@@ -314,7 +325,7 @@
   <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&text=Cursos%20e%20Certifica%C3%A7%C3%B5es&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt"  />
 </div>
 
-###
+####
 
 <p align="left">
 
@@ -325,6 +336,7 @@
    * Manipulação de DOM
    * async/await
    * Criação de APIs REST.
+   * React
   
 <div style="background-color: white; width: 100%; height: 2px;"></div>
 
@@ -345,7 +357,7 @@
 </p>
 
 
-###
+####
 
 
 <div>
@@ -358,8 +370,8 @@
     <tr>
       <th>Linkedin</th>
       <th>Portfólio</th>
-      <th>Gmail</th>
-      <th>Visualizar Currículo</th>
+      <th>Email</th>
+      <th>Currículo</th>
     </tr>
   </thead>
 
@@ -381,8 +393,8 @@
         </a>
       </td>
       <td>
-        <a className="downloadBtn" href="/Curriculo.pdf" download="Curriculo.pdf" >
-            <img src="https://www.svgrepo.com/show/281704/curriculum-resume.svg" width="52" height="40" >
+        <a className="download" href="/Curriculo.pdf" download="Curriculo.pdf" >
+            <img src="https://www.svgrepo.com/show/281704/curriculum-resume.svg" title="Currículo" width="52" height="40" >
         </a>
       </td>
     </tr>
@@ -390,7 +402,7 @@
   
 </table>
 
-###
+####
 
 <br>
 <br>
